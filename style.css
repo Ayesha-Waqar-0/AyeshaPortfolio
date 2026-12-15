@@ -1,0 +1,197 @@
+
+:root {
+    --blue: #4a90e2;
+    --light-blue: #dceeff;
+    --dark: #243447;
+    --white: #ffffff;
+    --gray: #667788;
+}
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--dark);
+    background: #f7faff;
+    line-height: 1.6;
+}
+
+/* Heading */
+h1 {
+    font-family: "Times New Roman", serif;
+    font-size: 24px;
+}
+
+/* Header */
+header {
+    padding: 45px 8%;
+    background: var(--light-blue) url("ayesha.jpg")
+                no-repeat right 30px center;
+    background-size: 130px;
+    min-height: 180px;
+}
+
+header p {
+    color: var(--gray);
+    margin-top: 8px;
+}
+
+/* Navigation */
+nav {
+    text-align: center;
+    padding: 18px;
+    background: var(--dark);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #8ec5ff;
+}
+
+nav a:active {
+    color: yellow;
+}
+
+nav a.active {
+    color: #8ec5ff;
+    border-bottom: 2px solid #8ec5ff;
+}
+
+/* Sections */
+section {
+    width: 85%;
+    margin: 30px auto;
+    padding: 25px;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0001;
+}
+
+h2 {
+    color: var(--blue);
+    margin-bottom: 15px;
+}
+
+/* Education Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+td:first-child {
+    background-color: var(--light-blue);
+    font-weight: bold;
+}
+
+/* Skills Card */
+.skill-card {
+    padding: 25px;
+    background-color: var(--light-blue);
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* ID Selector */
+#student-card {
+    border: 2px solid var(--blue);
+}
+
+.skill-card:hover {
+    background-color: #c6e3ff;
+    transform: translateY(-5px);
+}
+
+/* Projects */
+.projects {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    background: var(--light-blue);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    background: #c6e3ff;
+    transform: translateY(-5px);
+}
+
+/* Contact Links */
+#contact a {
+    display: inline-block;
+    color: var(--blue);
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+    color: var(--dark);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--dark);
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header {
+        background-size: 85px;
+        padding: 35px 5%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    section {
+        width: 92%;
+        padding: 18px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+    .projects {
+        flex-direction: column;
+    }
+}
